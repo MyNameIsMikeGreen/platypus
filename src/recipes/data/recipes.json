@@ -476,7 +476,7 @@
         "1 Egg",
         "150g Plain Flour",
         "1 Teaspoon Vanilla Extract",
-        "Half Teaspoon Bicarbonate of Soda",
+        "1/2 Teaspoon Bicarbonate of Soda",
         "Flavourings of Choice"
       ],
       "instructions": [
@@ -516,7 +516,7 @@
         "2 Large Eggs",
         "150g Caster Sugar",
         "100g Flour",
-        "Half Teaspoon Baking Powder",
+        "1/2 Teaspoon Baking Powder",
         "Pinch of Salt"
       ],
       "instructions": [
@@ -3116,7 +3116,7 @@
         "1 Egg",
         "150g Plain Flour",
         "1 Teaspoon Vanilla Extract",
-        "Half Teaspoon Bicarbonate of Soda",
+        "1/2 Teaspoon Bicarbonate of Soda",
         "100g Chocolate",
         "50g Chocolate Spread"
       ],
@@ -3568,6 +3568,42 @@
       ],
       "image_urls": [
         "https://res.cloudinary.com/mynameismikegreen/image/upload/v1786295597/Sausage%20Gnocchi/20250610_204617_jtrqbq.jpg"
+      ]
+    },
+    {
+      "id": 91,
+      "title": "Eggnog",
+      "ingredients": [
+        "6 Eggs",
+        "100g Sugar",
+        "240g Whipping Cream",
+        "475ml Whole Milk",
+        "1/2 Teaspoon Ground Nutmeg",
+        "1/4 Vanilla Extract",
+        "1/4 Teaspoon Salt",
+        "60ml Spiced Rum"
+      ],
+      "instructions": [
+        "Separate egg yolks.",
+        "Mix together egg yolks and sugar in a large bowl.",
+        "Mix cream, milk, nutmeg, and salt in a saucepan.",
+        "Bring saucepan mixture to a simmer, whisking constantly.",
+        "Very slowly add saucepan mixture to egg mixture, whisking constantly.",
+        "Pour combined mixture into saucepan.",
+        "Heat to 70\u00b0C",
+        "Add vanilla extract and rum.",
+        "Strain through sieve."
+      ],
+      "category": "MISCELLANEOUS",
+      "total_time_minutes": 30,
+      "active_time_minutes": 30,
+      "published_on": "2026-12-26",
+      "last_updated_on": "2026-12-26",
+      "is_final": true,
+      "is_favourite": true,
+      "tags": [],
+      "image_urls": [
+        "https://res.cloudinary.com/mynameismikegreen/image/upload/v1798298489/Eggnog/20261223_155350_yvavvi.jpg"
       ]
     }
   ]
