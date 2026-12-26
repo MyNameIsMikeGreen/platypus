@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-Install Python 3.14 and [uv](https://docs.astral.sh/uv/getting-started/installation/). Docker is
+Install Python 3.15 and [uv](https://docs.astral.sh/uv/getting-started/installation/). Docker is
 optional for local code work and required to validate the
 [deployment image](deployment.md).
 
